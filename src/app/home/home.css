@@ -1,0 +1,74 @@
+.profile-intro {
+  max-width: 150ch;
+  margin-inline: auto;
+  padding: 2rem 1rem;
+  line-height: 1.6;
+}
+
+.profile-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.profile-intro h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.profile-intro p {
+  max-width: 78ch;
+  margin: 0 auto 1rem;
+}
+
+:host {
+  display: block;
+  background-color: #242424;
+}
+
+.profile-intro {
+  background-color: #142238;
+  color: #e2e8f0;
+  border: 2px solid #a8b3c2;
+}
+
+.profile-intro a {
+  color: #8ec5ff;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.profile-intro a:hover,
+.profile-intro a:focus-visible {
+  color: #ffffff;
+}
+
+.profiles-surround {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1820px;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+.profile-intro {
+  max-width: none;
+  margin-inline: 0;
+}
+
+@media (width < 1024px) {
+  .profiles-surround {
+    padding-inline: 32px;
+  }
+}
+
+@media (width < 600px) {
+  .profiles-surround {
+    padding-inline: 12px;
+  }
+}
