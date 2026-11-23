@@ -1,0 +1,14 @@
+<div class="profiles-surround">
+  <nav class="social-links" aria-label="Professional and social profiles">
+    <h1>Professional and social profiles</h1>
+
+    @for (link of socialLinks; track link.platform) {
+      <a [href]="link.url" [attr.aria-label]="link.alt" target="_blank" rel="noopener noreferrer">
+        <span class="icon-shine">
+          <img [src]="link.img" alt="" />
+        </span>
+        <h2>{{ link.platform }}</h2>
+      </a>
+    }
+  </nav>
+</div>
