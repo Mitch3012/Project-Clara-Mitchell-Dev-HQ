@@ -31,12 +31,6 @@ h1 {
   margin: 0;
 }
 
-.profiles-surround {
-  background-color: #242424;
-  padding-block: 24px;
-  padding-inline: clamp(16px, 12vw, 250px);
-}
-
 .social-links {
   border: 2px solid #a8b3c2;
   padding: 24px;
