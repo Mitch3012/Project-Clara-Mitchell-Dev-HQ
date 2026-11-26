@@ -1,36 +1,48 @@
-import { Component } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { Router } from '@angular/router';
+import { ClaraModal } from '../clara-modal/clara-modal';
+import { Location } from '@angular/common';
 
 @Component({
-  imports: [],
+  imports: [ClaraModal],
   selector: 'app-orbitial-nav',
   styleUrl: './orbitial-nav.css',
   templateUrl: './orbitial-nav.html',
 })
 export class OrbitialNav {
+  private location = inject(Location);
+  showClara = signal(false);
+  private router = inject(Router);
   home() {
-    console.log('homeclicked');
+    this.router.navigate(['/']);
   }
 
   projects() {
-    console.log('projectsclicked');
+    this.router.navigate(['projects']);
   }
 
   resume() {
-    console.log('resumeclicked');
+    this.router.navigate(['resume']);
   }
 
   recommendations() {
-    console.log('recommendclicked');
+    window.open('https://www.linkedin.com/in/mitch3012jcm/details/recommendations');
   }
 
   contactMe() {
-    console.log('contactclicked');
+    this.router.navigate(['contact-me']);
   }
 
   claraAI() {
-    console.log('ClaraAIClicked');
+    this.showClara.set(true);
   }
-  dwnldresume() {
-    console.log('DownloadResumeClicked');
+  closeClara() {
+    this.showClara.set(false);
+  }
+  back() {
+    this.location.back();
+  }
+  forward() {
+    this.location.forward();
   }
 }

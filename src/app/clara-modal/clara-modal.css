@@ -1,0 +1,13 @@
+:host {
+  display: block;
+  color: #c0c0c0;
+}
+
+button {
+  color: #c0c0c0;
+  border: 1px solid #e4e9f2;
+  background-color: #142238;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
