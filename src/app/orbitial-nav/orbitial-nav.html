@@ -1,17 +1,45 @@
-<nav>
-  <button type="button" (click)="home()">Home</button>
-  <button type="button" (click)="projects()">Projects</button>
-  <button type="button" (click)="resume()">Résumé</button>
-  <button type="button" (click)="recommendations()">LinkedIn Recommendations</button>
-  <button type="button" (click)="contactMe()">Contact Me</button>
-  <button type="button" (click)="claraAI()">Clara AI Comming Soon</button>
-  <a class="download-button" href="john-mitchell-resume.pdf" download="John-Mitchell-Resume.pdf">
-    Download Résumé (PDF)
-  </a>
-  <button type="button" (click)="back()">Back</button>
-  <button type="button" (click)="forward()">Forward</button>
-</nav>
+<div class="profiles-surround">
+  <nav class="navigation" aria-label="Main navigation">
+    <div class="orbital-container">
+      <button class="orbital-button home-button" type="button" (click)="home()">Home</button>
 
-@if (showClara()) {
-  <app-clara-modal (close)="closeClara()" />
-}
+      <button class="orbital-button project-button" type="button" (click)="projects()">
+        Projects
+      </button>
+
+      <button class="orbital-button resume-button" type="button" (click)="resume()">Résumé</button>
+
+      <button
+        class="orbital-button recommendations-button"
+        type="button"
+        (click)="recommendations()"
+      >
+        LinkedIn Recommendations
+      </button>
+
+      <button class="orbital-button contactMe-button" type="button" (click)="contactMe()">
+        Contact Me
+      </button>
+
+      <button class="clara-button" type="button" (click)="claraAI()">CLARA AI Coming Soon</button>
+    </div>
+
+    <div class="secondary-navigation">
+      <button type="button" (click)="back()">Back</button>
+
+      <a
+        class="download-button"
+        href="john-mitchell-resume.pdf"
+        download="John-Mitchell-Resume.pdf"
+      >
+        Download Résumé (PDF)
+      </a>
+
+      <button type="button" (click)="forward()">Forward</button>
+    </div>
+  </nav>
+
+  @if (showClara()) {
+    <app-clara-modal (close)="closeClara()" />
+  }
+</div>
