@@ -1,6 +1,11 @@
 :host {
   display: block;
+  background-color: #242424;
   color: #c0c0c0;
+  text-align: center;
+  max-width: 65ch;
+  margin-inline: auto;
+  padding: 2rem;
 }
 
 button {
@@ -10,4 +15,20 @@ button {
   padding: 0.5rem 1rem;
   border-radius: 5px;
   cursor: pointer;
+}
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  padding-top: 10px;
+}
+.releaseDate {
+  gap: 1rem;
+}
+button:hover {
+  background-color: #c0c0c0;
+  color: #142238;
+  transition: 0.3s ease;
 }
