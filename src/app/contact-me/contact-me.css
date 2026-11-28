@@ -1,0 +1,102 @@
+:host {
+  display: block;
+  background-color: #242424;
+  color: #c0c0c0;
+  padding: 2rem 1rem;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  box-sizing: border-box;
+  padding: clamp(1rem, 4vw, 2rem);
+  background-color: #142238;
+  border: 1px solid #c0c0c0;
+  border-radius: 10px;
+  box-sizing: border-box;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  text-align: center;
+  border-bottom: 1px solid #c0c0c0;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  line-height: 1.6;
+  margin: 0.5rem 0;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-icon {
+  width: clamp(48px, 5vw, 70px);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+a {
+  color: #c0c0c0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+a:focus-visible {
+  outline: 2px solid #e4e9f2;
+  outline-offset: 4px;
+}
+
+.availability-section {
+  border-top: 1px solid #c0c0c0;
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #4ade80;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  background-color: #4ade80;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #4ade80;
+}

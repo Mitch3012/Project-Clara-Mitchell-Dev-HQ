@@ -26,7 +26,11 @@ export class OrbitialNav {
   }
 
   recommendations() {
-    window.open('https://www.linkedin.com/in/mitch3012jcm/details/recommendations');
+    window.open(
+      'https://www.linkedin.com/in/mitch3012jcm/details/recommendations',
+      '_blank',
+      'noopener, noreferer',
+    );
   }
 
   contactMe() {

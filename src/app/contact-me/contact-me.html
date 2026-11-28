@@ -1,1 +1,36 @@
-<p>contact-me works!</p>
+<app-orbitial-nav></app-orbitial-nav>
+<section class="contact-container">
+  <h1>Contact Details</h1>
+
+  @for (detail of contactDetails; track detail.label) {
+    <div class="contact-row">
+      <img class="contact-icon" [src]="detail.icon" alt="" />
+      <h2>{{ detail.label }}</h2>
+      @if (detail.href) {
+        <a [href]="detail.href">{{ detail.value }}</a>
+      } @else {
+        <p>{{ detail.value }}</p>
+      }
+    </div>
+  }
+
+  <section class="availability-section">
+    <h2>Availability</h2>
+
+    <div class="availability">
+      <span class="status-dot" aria-hidden="true"></span>
+      <p>Open to opportunities</p>
+    </div>
+
+    <p>Available for junior software development roles and freelance projects.</p>
+
+    <p>
+      <strong>West Midlands & Birmingham, UK</strong> | On-site, hybrid and remote opportunities
+    </p>
+
+    <p><strong>London</strong> | hybrid and remote</p>
+
+    <p><strong>UK Wide</strong> | remote</p>
+  </section>
+</section>
+<app-social-links></app-social-links>
