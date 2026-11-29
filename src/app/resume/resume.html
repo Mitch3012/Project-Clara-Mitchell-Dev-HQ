@@ -1,1 +1,228 @@
-<p>resume works!</p>
+<app-orbitial-nav></app-orbitial-nav>
+<section class="resume-container">
+  <section class="resume-card proProfile">
+    <h2>Professional Profile</h2>
+
+    <p>
+      Technology-focused independent developer with hands-on experience designing, developing,
+      testing and deploying web applications using
+      <strong>Angular, TypeScript, JavaScript and Firebase</strong>, alongside foundational
+      experience in back-end technologies.
+    </p>
+
+    <p>
+      Completed the
+      <strong> Full Stack Development with AI Professional Certification</strong> through Codecademy
+      and currently pursuing further professional development in back-end engineering, C#, data
+      structures and algorithms.
+    </p>
+
+    <p>
+      Brings over 20 years of professional experience across customer service, financial services
+      and commercial environments, combining technical capabilities with analytical thinking,
+      structured problem-solving, regulatory awareness, attention to detail and a strong
+      understanding of business and user requirements.
+    </p>
+
+    <p>
+      Committed to developing secure, reliable, accessible and maintainable software, using AI
+      responsibly as a development tool rather than a substitute for engineering judgement.
+    </p>
+    <br />
+  </section>
+
+  <h2 class="resume-card tech-tile">Technical Skills</h2>
+  <section class="skills-grid">
+    @for (category of technicalSkills; track category.category) {
+      <div class="resume-card">
+        <h3>{{ category.category }}</h3>
+        <ul class="techSkillsList">
+          @for (skill of category.skills; track skill) {
+            <li>{{ skill }}</li>
+          }
+        </ul>
+      </div>
+    }
+  </section>
+
+  <section class="resume-card transferable-skills">
+    <h2>Transferable Skills</h2>
+
+    <ul class="transferableSkills">
+      @for (skill of transferableSkills; track skill) {
+        <li>{{ skill }}</li>
+      }
+    </ul>
+  </section>
+  <section class="resume-card training">
+    <h2>Training and Professional Development</h2>
+
+    <h3>Codecademy's Full-Stack Development with AI Bootcamp June 2026 - October 2026</h3>
+
+    <p>
+      <strong>Achievement:</strong> Joint Winner of the boot camp's project competition, recognising
+      the development of
+      <a
+        class="achievementLink"
+        href="https://www.linkedin.com/feed/update/urn:li:activity:7506354479072624641/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Task Board.</a
+      >
+    </p>
+
+    <p>
+      Developed practical skills in JavaScript, TypeScript, front-end and back-end development,
+      databases, APIs, Git and GitHub. Applied these skills through hands-on projects, strengthening
+      my understanding of software development, problem-solving, debugging and testing. Also
+      developed an understanding of how AI can support software development while maintaining
+      responsibility for the quality and reliability of my code.
+    </p>
+    <h3>Codecademy - Independent Learning and Professional Development - March 2026 to Present</h3>
+    <p>
+      Continuing to develop my skills as a Full-Stack Developer, with a focus on building real-world
+      applications, problem-solving and strengthening my understanding of software engineering.
+      Since completing my Full-Stack Development with AI Bootcamp, I have continued my independent
+      learning in the following areas:
+    </p>
+
+    <ul class="development">
+      <li>Back-End Engineer Career Path</li>
+      <li>Data structures and algorithms</li>
+      <li>C# and object-oriented programming</li>
+      <li>Angular and TypeScript</li>
+      <li>Git and GitHub</li>
+      <li>Software testing and debugging</li>
+    </ul>
+    <p>
+      I believe in continuous learning and putting theory into practice through independent
+      projects, with a focus on writing reliable, maintainable and accessible software.
+    </p>
+    <h3>
+      IT Career Switch – Junior Full-Stack Developer Coding Traineeship March 2024 - March 2026
+    </h3>
+    <p>
+      Started my journey into software development through a structured coding traineeship,
+      developing a foundation in front-end and back-end development, programming fundamentals and
+      problem-solving. During this period, I developed an interest in understanding how applications
+      work, building my technical knowledge and applying what I learned through practical coding
+      exercises. This provided the foundation for my continued independent learning and professional
+      development through Codecademy.
+    </p>
+  </section>
+  <section class="resume-card qualifications">
+    <h2>Qualifications and Certifications</h2>
+    <h3>Codecademy – Professional Certifications</h3>
+    <ul class="qualList">
+      <li>
+        <a
+          class="qualificationLink"
+          href="https://www.codecademy.com/profiles/john_mitchell/certificates/69f4b29316aeb000264c8ad4"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Full Stack Development with AI Professional Certification</a
+        >
+        – October 2026
+      </li>
+
+      <li>
+        <a
+          class="qualificationLink"
+          href="https://www.codecademy.com/profiles/john_mitchell/certificates/6a9b43c2e6f664003aaa889a"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Beyond Vibe Coding: Engineering Production-Grade AI Code Professional Certification</a
+        >
+        – October 2026
+      </li>
+    </ul>
+
+    <h3>Codecademy – Courses and Skill Paths</h3>
+    <ul class="qualList">
+      <li>Git & GitHub</li>
+
+      <li>Intermediate TypeScript</li>
+
+      <li>Angular</li>
+
+      <li>Intermediate JavaScript</li>
+
+      <li>Command Line</li>
+
+      <li>Build a Website with HTML, CSS and GitHub – Skill Path</li>
+
+      <li>Asynchronous JavaScript</li>
+
+      <li>TypeScript</li>
+
+      <li>JavaScript</li>
+    </ul>
+    <h3>IT Career Switch</h3>
+    <ul class="qualList">
+      <li>Introduction to Python</li>
+      <li>JavaScript Essentials</li>
+      <li>Programming in HTML5 with JavaScript and CSS3</li>
+    </ul>
+    <h3>Additional Qualification</h3>
+    <ul class="qualList">
+      <li>NVQ Level 2 Business Administration</li>
+    </ul>
+  </section>
+  <section class="resume-card workExp">
+    <h2>Work Experience</h2>
+
+    <h3>Customer Service Advisor - Wesleyan Assurance Society February 2025 – January 2026</h3>
+    <p>Processed ISA and investment applications, including AML and fraud checks.</p>
+
+    <p>Supported financial advisers and customers with new business enquiries.</p>
+
+    <p>Managed high-volume inboxes and secure in-app customer communications.</p>
+
+    <p>Ensured compliance with internal policies and financial regulations.</p>
+
+    <p>Balanced financial processing responsibilities with ongoing customer communications.</p>
+    <p>
+      <strong> Key Achievement:</strong> Achieved a 100% pass rate in regulatory training and was
+      trusted with regulated financial processing responsibilities.
+    </p>
+    <h3>BNP Paribas - Customer Service Representative - April 2023 to February 2024</h3>
+    <p>Handled high volumes of inbound customer calls.</p>
+    <p>Responded to customer enquiries within a professional financial services environment.</p>
+    <h3>
+      FH Cann & Associates - Senior Customer Service Representative - November 2020 to January 2023
+    </h3>
+    <p>
+      Supported customers with enquiries regarding their benefits in a fast-paced working
+      environment.
+    </p>
+
+    <p>Managed multiple responsibilities while maintaining accuracy and service quality.</p>
+
+    <p>Resolved customer complaints and challenging enquiries within company policies.</p>
+
+    <p>Maintained an up-to-date understanding of company information and procedures.</p>
+
+    <p>
+      <strong>Key achievement:</strong> Consistently achieved 100% audit scores and earned two
+      promotions during my employment.
+    </p>
+    <h3>Temporary Alternative - Telemarketing Executive - June 2016 to November 2020</h3>
+    <p>Promoted international trade exhibitions in Hong Kong.</p>
+
+    <p>Engaged with previous attendees, prospective customers and business directors.</p>
+
+    <p>Built and maintained strong professional customer relationships.</p>
+    <p>
+      Used social media and telephone communications to promote exhibitions and engage VIP buyers.
+    </p>
+  </section>
+  <div class="resume-card education">
+    <h2>Education</h2>
+    <h3>Sutton Coldfield College of Further Education September 1990 to June 1993</h3>
+    <h3>Solihull Itec 1988 to 1990</h3>
+    <h3>Stockland Green School 1983 to 1988</h3>
+  </div>
+</section>
+<app-social-links></app-social-links>

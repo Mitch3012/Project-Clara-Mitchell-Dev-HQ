@@ -1,0 +1,114 @@
+* {
+  color: #c0c0c0;
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.transferable-skills {
+  border: 1px solid #c0c0c0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  background-color: #142238;
+
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.transferableSkills {
+  list-style: disc;
+  margin-left: 1.5rem;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.transferableSkills li {
+  break-inside: avoid;
+}
+
+@media (max-width: 768px) {
+  .transferableSkills {
+    columns: 1;
+  }
+}
+p {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+.tech-tile {
+  margin-top: 1rem;
+}
+.training {
+  margin-bottom: 1rem;
+}
+.development {
+  margin-bottom: 1rem;
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+
+.achievementLink,
+.qualificationLink {
+  color: #8ec5ff;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+a:hover,
+a:focus-visible {
+  color: #ffffff;
+}
+.qualifications {
+  margin-bottom: 1rem;
+}
+.qualList {
+  margin-bottom: 1rem;
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+.techSkillsList {
+  margin-bottom: 1rem;
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+
+.workExp {
+  margin-bottom: 1rem;
+}
+
+.resume-container {
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: 1rem;
+}
+.resume-card {
+  border: 1px solid #c0c0c0;
+  border-radius: 10px;
+  padding: 1.25rem;
+  background-color: #142238;
+}

@@ -142,7 +142,12 @@
 /* Hover effects */
 
 .secondary-navigation button:hover,
-.download-button:hover {
+.download-button:hover,
+.recommendations-button:hover,
+.home-button:hover,
+.project-button:hover,
+.resume-button:hover,
+.contactMe-button:hover {
   background-color: #e4e9f2;
   box-shadow: 0 0 15px #c0c0c080;
 }
@@ -181,4 +186,11 @@
 
 .navigation {
   padding: 25px;
+}
+h1 {
+  color: #c0c0c0;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 1rem;
 }
