@@ -1,37 +1,44 @@
 @import 'tailwindcss';
 
-.profiles-surround {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 24px;
-  max-width: 1600px;
-  margin-inline: auto;
-  box-sizing: border-box;
-  margin-block-end: 16px;
-}
 body {
   background-color: #242424;
   margin: 0;
 }
+
+/* Homepage outer container */
+.profiles-surround {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  margin-block-end: 16px;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #142238;
+}
+
+.profile-intro {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  box-sizing: border-box;
+  background-color: #142238;
+}
+
+/* Antique gold name */
+
 .profile-intro .myNameIs {
   font-size: clamp(2rem, 5vw, 4rem);
   text-align: center;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: #c0c0c0;
-  text-shadow: 0 2px 3px rgba(0, 0, 0, 0.6);
-  background: linear-gradient(#e8e8e8, #f7e7ce 50%);
-
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  text-shadow: none;
-  filter: none;
 
   background-image:
-    linear-gradient(110deg, transparent 43%, rgb(255 255 255 / 90%) 50%, transparent 57%),
-    linear-gradient(#e8e8e8, #f7e7ce 50%);
+    linear-gradient(110deg, transparent 43%, #fff4d6 50%, transparent 57%),
+    linear-gradient(180deg, #f7e7ce 0%, #d4af37 35%, #92733c 50%, #c5a572 75%, #e8d5a3 100%);
 
   background-size:
     300% 100%,
@@ -42,7 +49,19 @@ body {
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
+
+  transition: background-position 1.2s ease-in-out;
 }
+
+/* Gold light-sweep animation */
+
+.profile-intro .myNameIs:hover {
+  background-position:
+    0% center,
+    center;
+}
+
+/* Antique gold underline */
 
 .myNameIs::after {
   content: '';
@@ -52,8 +71,10 @@ body {
   height: 2px;
   margin: 8px auto 0;
 
-  background: linear-gradient(90deg, transparent, #808080, #e8e8e8, #808080, transparent);
+  background: linear-gradient(90deg, transparent, #92733c, #e8d5a3, #92733c, transparent);
 }
+
+/* Links */
 
 a {
   color: #c0c0c0;
@@ -71,6 +92,8 @@ a:focus-visible {
   outline-offset: 4px;
   border-radius: 2px;
 }
+
+/* Availability indicator */
 
 .availability {
   display: flex;
@@ -97,4 +120,29 @@ a:focus-visible {
   font-size: 0.9rem;
   line-height: 1.6;
   margin-top: 0.75rem;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-intro .myNameIs {
+    transition: none;
+  }
+
+  .profile-intro .myNameIs:hover {
+    background-position:
+      100% center,
+      center;
+  }
+}
+.profiles-surround {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  margin-block-end: 16px;
+  box-sizing: border-box;
+  background-color: #242424;
 }

@@ -12,6 +12,7 @@ import { Location } from '@angular/common';
 export class OrbitialNav {
   private location = inject(Location);
   showClara = signal(false);
+  showEasterEgg = signal(false);
   private router = inject(Router);
   home() {
     this.router.navigate(['/']);
@@ -42,6 +43,11 @@ export class OrbitialNav {
   }
   closeClara() {
     this.showClara.set(false);
+    this.showEasterEgg.set(true);
+
+    setTimeout(() => {
+      this.showEasterEgg.set(false);
+    }, 4000);
   }
   back() {
     this.location.back();

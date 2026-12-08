@@ -194,3 +194,46 @@ h1 {
   font-weight: bold;
   margin-bottom: 1rem;
 }
+.easter-egg {
+  text-align: center;
+  padding: 1rem;
+  color: #c5a572;
+  background-color: #142238;
+  border: 2px solid #c0c0c0;
+}
+
+.Clara-Image {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.easter-egg span {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #d4af37;
+}
+
+.easter-egg p {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #e8d5a3;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .easter-egg {
+    animation: reveal 0.5s ease-in;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

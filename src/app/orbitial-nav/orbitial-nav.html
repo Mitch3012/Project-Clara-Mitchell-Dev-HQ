@@ -41,6 +41,13 @@
   </nav>
 
   @if (showClara()) {
-    <app-clara-modal (close)="closeClara()" />
+    <app-clara-modal (close)="closeClara()"></app-clara-modal>
+  }
+  @if (showEasterEgg()) {
+    <div class="easter-egg" role="status">
+      <img class="Clara-Image" src="Clara.png" alt="Clara Robot Image" />
+      <span>42</span>
+      <p>The Answer to Life, the Universe, and Everything.</p>
+    </div>
   }
 </div>

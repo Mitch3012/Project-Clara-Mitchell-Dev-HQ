@@ -1,34 +1,87 @@
 :host {
   display: block;
-  background-color: #242424;
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  margin-top: 0px;
+  margin-bottom: 16px;
+  padding: 2rem;
+  box-sizing: border-box;
+
+  background-color: #142238;
   color: #c0c0c0;
   text-align: center;
-  max-width: 65ch;
-  margin-inline: auto;
-  padding: 2rem;
+
+  border: 2px solid #a8b3c2;
+  border-radius: 10px;
 }
+
+/* Heading */
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Description */
+
+p {
+  max-width: 65ch;
+  margin: 0 auto 1rem;
+  line-height: 1.6;
+}
+
+/* Release date */
+
+.releaseDate {
+  display: block;
+  margin: 1rem auto;
+  font-weight: 700;
+}
+
+/* Close button */
 
 button {
   color: #c0c0c0;
   border: 1px solid #e4e9f2;
   background-color: #142238;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem 1.5rem;
   border-radius: 5px;
   cursor: pointer;
+  margin-top: 0.75rem;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
-h1 {
-  margin: 0 0 0.5rem;
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  font-weight: 700;
-  line-height: 1.2;
-  text-align: center;
-  padding-top: 10px;
-}
-.releaseDate {
-  gap: 1rem;
-}
+
 button:hover {
   background-color: #c0c0c0;
   color: #142238;
-  transition: 0.3s ease;
+}
+
+button:focus-visible {
+  outline: 2px solid #e4e9f2;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
+  }
+}
+
+@media (max-width: 600px) {
+  :host {
+    padding: 1.5rem 1rem;
+  }
+}
+.Clara-Image {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin-inline: auto;
 }
