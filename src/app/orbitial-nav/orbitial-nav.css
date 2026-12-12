@@ -100,11 +100,11 @@
 
 .secondary-navigation {
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: 1fr auto auto 1fr;
   align-items: center;
   gap: clamp(5px, 2vw, 20px);
   width: 100%;
-  max-width: 600px;
+  max-width: 800px;
   margin: 25px auto 0;
 }
 
@@ -167,17 +167,20 @@
   .download-button {
     grid-column: 1 / -1;
     grid-row: 1;
-    width: 100%;
-    margin: 0;
-    white-space: normal;
   }
 
+  .secondary-navigation button:nth-child(3) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
   .secondary-navigation button:first-child,
   .secondary-navigation button:last-child {
+    grid-row: 3;
     width: 100%;
     justify-self: stretch;
   }
 }
+
 @media (max-width: 480px) {
   .navigation {
     padding: 12px;
@@ -219,7 +222,13 @@ h1 {
 .easter-egg p {
   font-size: 0.9rem;
   font-style: italic;
-  color: #e8d5a3;
+  color: #c0c0c0;
+}
+
+.easter-egg {
+  border: 2px solid #a8b3c2;
+  border-radius: 10px;
+  box-sizing: border-box;
 }
 
 @media (prefers-reduced-motion: no-preference) {

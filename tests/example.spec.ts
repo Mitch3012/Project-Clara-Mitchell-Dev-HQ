@@ -5,6 +5,7 @@ test('Project CLARA complete navigation journey', async ({ page }) => {
 
   await test.step('Projects navigation', async () => {
     await page
+      .locator('.orbital-container')
       .getByRole('button', {
         name: 'Projects',
         exact: true,
@@ -27,7 +28,6 @@ test('Project CLARA complete navigation journey', async ({ page }) => {
       }),
     ).toBeVisible();
   });
-  await page.locator('.orbital-button.resume-button').click();
 
   await test.step('Contact navigation', async () => {
     await page
