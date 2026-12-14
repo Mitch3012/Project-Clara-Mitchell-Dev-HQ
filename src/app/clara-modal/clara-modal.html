@@ -1,12 +1,18 @@
-<div cdkTrapFocus [cdkTrapFocusAutoCapture]="true">
-  <h1>Welcome to CLARA!</h1>
+<div
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="clara-title"
+  cdkTrapFocus
+  [cdkTrapFocusAutoCapture]="true"
+>
+  <h1 id="clara-title">Welcome to CLARA!</h1>
   <img class="Clara-Image" src="Clara.png" alt="Clara Robot Image" />
   <p>
     Meet your future AI assistant. Thank you for visiting! CLARA is currently in development, and I
     look forward to welcoming you back when she's ready.
   </p>
   <p class="releaseDate">
-    <strong> Estimated release date: 23 December 2026. </strong>
+    <strong> Estimated release date: Early 2027. </strong>
   </p>
   <button type="button" (click)="closeModal()">Close</button>
 </div>

@@ -30,7 +30,7 @@ export class OrbitialNav {
     window.open(
       'https://www.linkedin.com/in/mitch3012jcm/details/recommendations',
       '_blank',
-      'noopener, noreferer',
+      'noopener, noreferrer',
     );
   }
 

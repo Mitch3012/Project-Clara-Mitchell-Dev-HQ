@@ -49,6 +49,7 @@ p {
   object-fit: contain;
   border-radius: 10px;
   flex-shrink: 0;
+  margin-left: 10px;
 }
 
 .contact-info {
